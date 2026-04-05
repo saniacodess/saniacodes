@@ -1,4 +1,3 @@
-# saniacodes
 # 💫 About Me:
 Uni Student | Programmer | Interested in AI and How it implements<br>in our daily life.
 
